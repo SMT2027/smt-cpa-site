@@ -1,0 +1,25 @@
+# robots.txt — smt-cpa.ca
+# Tous les robots sont permis, y compris les moteurs de recherche et les moteurs de réponse IA.
+
+User-agent: *
+Allow: /
+
+# Moteurs de réponse IA (recherche et citations)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+
+# Robots qui servent aussi à entraîner les modèles d'IA.
+# Pour les bloquer, remplacer « Allow: / » par « Disallow: / » ci-dessous.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://smt-cpa.ca/sitemap.xml
